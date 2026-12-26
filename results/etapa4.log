@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:32,  1.90it/s]Loading weights:  55%|█████▌    | 160/290 [00:00<00:00, 332.26it/s]Loading weights:  84%|████████▍ | 244/290 [00:00<00:00, 373.37it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 317.20it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1799: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[  2483s] sin_clave {'tokens_ok': 0.9317697228144989, 'mensajes_100': 0.75, 'busquedas_ampliadas': 104}
+[ 11144s] con_rotacion_secreta {'tokens_ok': 0.744136460554371, 'mensajes_100': 0.0, 'busquedas_ampliadas': 449}
+[ 11144s] FIN etapa 4

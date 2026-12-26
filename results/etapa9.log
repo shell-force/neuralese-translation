@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<05:21,  1.11s/it]Loading weights:  43%|████▎     | 124/290 [00:01<00:01, 131.74it/s]Loading weights:  59%|█████▊    | 170/290 [00:01<00:00, 155.25it/s]Loading weights:  71%|███████   | 206/290 [00:01<00:00, 160.51it/s]Loading weights:  81%|████████  | 235/290 [00:01<00:00, 154.06it/s]Loading weights:  89%|████████▉ | 259/290 [00:02<00:00, 161.21it/s]Loading weights:  97%|█████████▋| 281/290 [00:02<00:00, 152.25it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 132.77it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1799: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[  1155s] dbg 151936 151936 70211 <class 'int'> 151935 0 (151936, 896)
+[  1155s] {'msg': 1, 'pos': 1, 'real': ' amigo', 'rank_real': 0, 'dist_real': 2.2415904442292163e-06, 'dist_min': 2.2415904442292163e-06, 'mejor': ' amigo', 'top5': [' amigo', ' amigos', ' compañero', ' amis', ' friend'], 'error_rotacion_relativo': 5.665380715842992e-11}
+[  2439s] dbg 151936 151936 61027 <class 'int'> 151935 0 (151936, 896)
+[  2439s] {'msg': 9, 'pos': 8, 'real': ' seguro', 'rank_real': 0, 'dist_real': 1.8386727124263305e-06, 'dist_min': 1.8386727124263305e-06, 'mejor': ' seguro', 'top5': [' seguro', ' seguridad', ' segurança', ' secure', ' безопасности'], 'error_rotacion_relativo': 1.358163938657847e-10}
+[  2439s] FIN etapa 9

@@ -1,0 +1,41 @@
+{
+ "etapa": 3,
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "n_test": 12,
+ "resultados": {
+  "24": {
+   "sin_clave": {
+    "tokens_ok": 0.9829424307036247,
+    "mensajes_100": 0.75,
+    "ejemplos": [
+     {
+      "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+      "traducido": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+      "igual": true
+     },
+     {
+      "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+      "traducido": "Hola,! Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+      "igual": false
+     }
+    ]
+   },
+   "con_rotacion_secreta": {
+    "tokens_ok": 0.0,
+    "mensajes_100": 0.0,
+    "ejemplos": [
+     {
+      "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+      "traducido": "0���� 사��ämpfe ��� xPos �osal ���� OSD ゐ�🧢 � is ッ��Aqu �Elapsed 泱�㮋�",
+      "igual": false
+     },
+     {
+      "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+      "traducido": "oya�� a ���������\tos �� yPos �🎑 �romosome 曩 隴 迺 �方形 � sobre �indsight � Серг �",
+      "igual": false
+     }
+    ]
+   }
+  }
+ }
+}

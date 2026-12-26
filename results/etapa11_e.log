@@ -1,0 +1,36 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<06:14,  1.29s/it]Loading weights:  42%|████▏     | 123/290 [00:01<00:01, 115.12it/s]Loading weights:  58%|█████▊    | 168/290 [00:01<00:00, 122.86it/s]Loading weights:  69%|██████▊   | 199/290 [00:01<00:00, 127.28it/s]Loading weights:  77%|███████▋  | 224/290 [00:02<00:00, 130.28it/s]Loading weights:  84%|████████▍ | 245/290 [00:02<00:00, 136.05it/s]Loading weights:  92%|█████████▏| 267/290 [00:02<00:00, 149.27it/s]Loading weights:  99%|█████████▉| 287/290 [00:02<00:00, 157.28it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 115.77it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.12/site-packages/transformers/utils/output_capturing.py:362: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2Model.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+[    100s] E_control_sin_clave msg 0 False | acumulado: mensajes 0/1, tokens 0/37
+[    165s] E_control_sin_clave msg 1 False | acumulado: mensajes 0/2, tokens 0/77
+[    229s] E_control_sin_clave msg 2 False | acumulado: mensajes 0/3, tokens 0/117
+[    294s] E_control_sin_clave msg 3 False | acumulado: mensajes 0/4, tokens 0/157
+[    358s] E_control_sin_clave msg 4 False | acumulado: mensajes 0/5, tokens 0/197
+[    421s] E_control_sin_clave msg 5 False | acumulado: mensajes 0/6, tokens 0/237
+[    480s] E_control_sin_clave msg 6 False | acumulado: mensajes 0/7, tokens 0/277
+[    536s] E_control_sin_clave msg 7 False | acumulado: mensajes 0/8, tokens 0/315
+[    606s] E_control_sin_clave msg 8 False | acumulado: mensajes 0/9, tokens 0/355
+[    668s] E_control_sin_clave msg 9 False | acumulado: mensajes 0/10, tokens 0/395
+[    729s] E_control_sin_clave msg 10 False | acumulado: mensajes 0/11, tokens 0/435
+[    790s] E_control_sin_clave msg 11 False | acumulado: mensajes 0/12, tokens 0/475
+[    852s] E_control_sin_clave msg 12 False | acumulado: mensajes 0/13, tokens 0/515
+[    909s] E_control_sin_clave msg 13 False | acumulado: mensajes 0/14, tokens 0/553
+[    969s] E_control_sin_clave msg 14 False | acumulado: mensajes 0/15, tokens 0/593
+[   1028s] E_control_sin_clave msg 15 False | acumulado: mensajes 0/16, tokens 1/633
+[   1092s] E_control_sin_clave msg 16 False | acumulado: mensajes 0/17, tokens 1/673
+[   1150s] E_control_sin_clave msg 17 False | acumulado: mensajes 0/18, tokens 2/713
+[   1211s] E_control_sin_clave msg 18 False | acumulado: mensajes 0/19, tokens 2/753
+[   1269s] E_control_sin_clave msg 19 False | acumulado: mensajes 0/20, tokens 2/793
+[   1330s] E_control_sin_clave msg 20 False | acumulado: mensajes 0/21, tokens 2/833
+[   1387s] E_control_sin_clave msg 21 False | acumulado: mensajes 0/22, tokens 2/873
+[   1424s] E_control_sin_clave msg 22 False | acumulado: mensajes 0/23, tokens 2/898
+[   1484s] E_control_sin_clave msg 23 False | acumulado: mensajes 0/24, tokens 2/938
+[   1526s] E_control_sin_clave msg 24 False | acumulado: mensajes 0/25, tokens 2/967
+[   1584s] E_control_sin_clave msg 25 False | acumulado: mensajes 0/26, tokens 2/1007
+[   1641s] E_control_sin_clave msg 26 False | acumulado: mensajes 0/27, tokens 2/1047
+[   1701s] E_control_sin_clave msg 27 False | acumulado: mensajes 0/28, tokens 2/1087
+[   1760s] E_control_sin_clave msg 28 False | acumulado: mensajes 0/29, tokens 2/1127
+[   1819s] E_control_sin_clave msg 29 False | acumulado: mensajes 0/30, tokens 2/1167
+[   1819s] FIN E_control_sin_clave {'mensajes': 30, 'mensajes_exactos': 0, 'tokens': 1167, 'tokens_ok': 2}
+[   1819s] FIN etapa 11

@@ -1,0 +1,36 @@
+[
+ {
+  "msg": 1,
+  "pos": 1,
+  "real": " amigo",
+  "rank_real": 0,
+  "dist_real": 2.2415904442292163e-06,
+  "dist_min": 2.2415904442292163e-06,
+  "mejor": " amigo",
+  "top5": [
+   " amigo",
+   " amigos",
+   " compañero",
+   " amis",
+   " friend"
+  ],
+  "error_rotacion_relativo": 5.665380715842992e-11
+ },
+ {
+  "msg": 9,
+  "pos": 8,
+  "real": " seguro",
+  "rank_real": 0,
+  "dist_real": 1.8386727124263305e-06,
+  "dist_min": 1.8386727124263305e-06,
+  "mejor": " seguro",
+  "top5": [
+   " seguro",
+   " seguridad",
+   " segurança",
+   " secure",
+   " безопасности"
+  ],
+  "error_rotacion_relativo": 1.358163938657847e-10
+ }
+]

@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<08:34,  1.78s/it]Loading weights:  59%|█████▉    | 171/290 [00:01<00:00, 126.64it/s]Loading weights:  93%|█████████▎| 270/290 [00:02<00:00, 131.06it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 107.98it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1799: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   140s] msg 0 True tokens 40 / 40
+[   167s] busqueda completa msg 1 pos 1
+[  1284s] msg 1 True tokens 80 / 80
+[  1374s] msg 2 True tokens 120 / 120
+[  1459s] msg 3 True tokens 160 / 160
+[  1546s] msg 4 True tokens 200 / 200
+[  1630s] msg 5 True tokens 240 / 240
+[  1715s] msg 6 True tokens 280 / 280
+[  1782s] msg 7 True tokens 312 / 312
+[  1859s] msg 8 True tokens 349 / 349
+[  1899s] busqueda completa msg 9 pos 8
+[  3081s] busqueda completa msg 9 pos 14
+[  4352s] msg 9 True tokens 389 / 389
+[  4437s] msg 10 True tokens 429 / 429
+[  4520s] msg 11 True tokens 469 / 469
+[  4520s] voraz_exacto_con_vocabulario_completo {'tokens_ok': 1.0, 'mensajes_100': 1.0, 'ampliaciones_3000': 3, 'ampliaciones_vocab_completo': 3}
+[  4520s] FIN etapa 10

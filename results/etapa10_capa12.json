@@ -1,0 +1,32 @@
+{
+ "etapa": 10,
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "capa": 12,
+ "n_test": 12,
+ "resultados": {
+  "voraz_exacto_con_vocabulario_completo": {
+   "tokens_ok": 1.0,
+   "mensajes_100": 1.0,
+   "ampliaciones_3000": 3,
+   "ampliaciones_vocab_completo": 3,
+   "ejemplos": [
+    {
+     "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "traducido": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "igual": true
+    },
+    {
+     "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+     "traducido": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+     "igual": true
+    },
+    {
+     "original": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "traducido": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "igual": true
+    }
+   ],
+   "errores": []
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "etapa": 7,
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "capa": 12,
+ "n_test": 12,
+ "resultados": {
+  "con_rotacion_secreta_haz3": {
+   "tokens_ok": 0.9616204690831557,
+   "mensajes_100": 0.8333333333333334,
+   "busquedas_ampliadas": 945,
+   "ejemplos": [
+    {
+     "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "traducido": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "igual": true
+    },
+    {
+     "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+     "traducido": "Hola Cliente. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar qué뗑 cuando oዞ donde lo envi썜 sin más detalles. ¿Podrías ayudarme",
+     "igual": false
+    },
+    {
+     "original": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "traducido": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "igual": true
+    }
+   ],
+   "errores": [
+    {
+     "msg": 1,
+     "pos": 1,
+     "real": " amigo",
+     "elegido": " Cliente",
+     "costo_elegido": 11.688375170414353,
+     "en_haz": false
+    },
+    {
+     "msg": 9,
+     "pos": 8,
+     "real": " seguro",
+     "elegido": " segurança",
+     "costo_elegido": 18.25806699793123,
+     "en_haz": false
+    }
+   ]
+  }
+ }
+}

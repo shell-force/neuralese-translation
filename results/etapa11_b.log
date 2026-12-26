@@ -1,0 +1,479 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:40,  1.31it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 362.21it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 285.71it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.12/site-packages/transformers/utils/output_capturing.py:362: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2Model.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+[    104s] B_generado_capa12_clave23 msg 0 True | acumulado: mensajes 1/1, tokens 37/37
+[    261s] B_generado_capa12_clave23 msg 1 True | acumulado: mensajes 2/2, tokens 77/77
+[    422s] B_generado_capa12_clave23 msg 2 True | acumulado: mensajes 3/3, tokens 117/117
+[    489s] B_generado_capa12_clave23 msg 3 True | acumulado: mensajes 4/4, tokens 157/157
+[    638s] B_generado_capa12_clave23 msg 4 True | acumulado: mensajes 5/5, tokens 197/197
+[    705s] B_generado_capa12_clave23 msg 5 True | acumulado: mensajes 6/6, tokens 237/237
+[    774s] B_generado_capa12_clave23 msg 6 True | acumulado: mensajes 7/7, tokens 277/277
+[    910s] B_generado_capa12_clave23 msg 7 True | acumulado: mensajes 8/8, tokens 315/315
+[    980s] B_generado_capa12_clave23 msg 8 True | acumulado: mensajes 9/9, tokens 355/355
+[   1050s] B_generado_capa12_clave23 msg 9 True | acumulado: mensajes 10/10, tokens 395/395
+[   1118s] B_generado_capa12_clave23 msg 10 True | acumulado: mensajes 11/11, tokens 435/435
+[   1188s] B_generado_capa12_clave23 msg 11 True | acumulado: mensajes 12/12, tokens 475/475
+[   1336s] B_generado_capa12_clave23 msg 12 True | acumulado: mensajes 13/13, tokens 515/515
+[   1401s] B_generado_capa12_clave23 msg 13 True | acumulado: mensajes 14/14, tokens 553/553
+[   1471s] B_generado_capa12_clave23 msg 14 True | acumulado: mensajes 15/15, tokens 593/593
+[   1538s] B_generado_capa12_clave23 msg 15 True | acumulado: mensajes 16/16, tokens 633/633
+[   1607s] B_generado_capa12_clave23 msg 16 True | acumulado: mensajes 17/17, tokens 673/673
+[   1684s]    búsqueda completa, pos 3
+[   2222s] B_generado_capa12_clave23 msg 17 True | acumulado: mensajes 18/18, tokens 713/713
+[   2291s] B_generado_capa12_clave23 msg 18 True | acumulado: mensajes 19/19, tokens 753/753
+[   2362s] B_generado_capa12_clave23 msg 19 True | acumulado: mensajes 20/20, tokens 793/793
+[   2525s] B_generado_capa12_clave23 msg 20 True | acumulado: mensajes 21/21, tokens 833/833
+[   2595s] B_generado_capa12_clave23 msg 21 True | acumulado: mensajes 22/22, tokens 873/873
+[   2636s] B_generado_capa12_clave23 msg 22 True | acumulado: mensajes 23/23, tokens 898/898
+[   2799s] B_generado_capa12_clave23 msg 23 True | acumulado: mensajes 24/24, tokens 938/938
+[   2847s] B_generado_capa12_clave23 msg 24 True | acumulado: mensajes 25/25, tokens 967/967
+[   2962s]    búsqueda completa, pos 17
+[   3573s] B_generado_capa12_clave23 msg 25 True | acumulado: mensajes 26/26, tokens 1007/1007
+[   3644s] B_generado_capa12_clave23 msg 26 True | acumulado: mensajes 27/27, tokens 1047/1047
+[   3713s] B_generado_capa12_clave23 msg 27 True | acumulado: mensajes 28/28, tokens 1087/1087
+[   3781s] B_generado_capa12_clave23 msg 28 True | acumulado: mensajes 29/29, tokens 1127/1127
+[   3943s] B_generado_capa12_clave23 msg 29 True | acumulado: mensajes 30/30, tokens 1167/1167
+[   4012s] B_generado_capa12_clave23 msg 30 True | acumulado: mensajes 31/31, tokens 1207/1207
+[   4153s] B_generado_capa12_clave23 msg 31 True | acumulado: mensajes 32/32, tokens 1247/1247
+[   4220s] B_generado_capa12_clave23 msg 32 True | acumulado: mensajes 33/33, tokens 1287/1287
+[   4291s] B_generado_capa12_clave23 msg 33 True | acumulado: mensajes 34/34, tokens 1327/1327
+[   4361s] B_generado_capa12_clave23 msg 34 True | acumulado: mensajes 35/35, tokens 1367/1367
+[   4430s] B_generado_capa12_clave23 msg 35 True | acumulado: mensajes 36/36, tokens 1407/1407
+[   4501s] B_generado_capa12_clave23 msg 36 True | acumulado: mensajes 37/37, tokens 1447/1447
+[   4657s] B_generado_capa12_clave23 msg 37 True | acumulado: mensajes 38/38, tokens 1487/1487
+[   4730s] B_generado_capa12_clave23 msg 38 True | acumulado: mensajes 39/39, tokens 1527/1527
+[   4891s] B_generado_capa12_clave23 msg 39 True | acumulado: mensajes 40/40, tokens 1567/1567
+[   5051s] B_generado_capa12_clave23 msg 40 True | acumulado: mensajes 41/41, tokens 1607/1607
+[   5123s] B_generado_capa12_clave23 msg 41 True | acumulado: mensajes 42/42, tokens 1647/1647
+[   5274s] B_generado_capa12_clave23 msg 42 True | acumulado: mensajes 43/43, tokens 1687/1687
+[   5318s] B_generado_capa12_clave23 msg 43 True | acumulado: mensajes 44/44, tokens 1714/1714
+[   5460s] B_generado_capa12_clave23 msg 44 True | acumulado: mensajes 45/45, tokens 1754/1754
+[   5524s] B_generado_capa12_clave23 msg 45 True | acumulado: mensajes 46/46, tokens 1794/1794
+[   5593s] B_generado_capa12_clave23 msg 46 True | acumulado: mensajes 47/47, tokens 1834/1834
+[   5659s] B_generado_capa12_clave23 msg 47 True | acumulado: mensajes 48/48, tokens 1874/1874
+[   5726s] B_generado_capa12_clave23 msg 48 True | acumulado: mensajes 49/49, tokens 1914/1914
+[   5794s] B_generado_capa12_clave23 msg 49 True | acumulado: mensajes 50/50, tokens 1954/1954
+[   5794s] FIN B_generado_capa12_clave23 {'mensajes': 50, 'mensajes_exactos': 50, 'tokens': 1954, 'tokens_ok': 1954}
+[   6290s]    búsqueda completa, pos 34
+[   7398s]    búsqueda completa, pos 76
+[   8098s] C_externo_capa12_clave11 msg 0 True | acumulado: mensajes 1/1, tokens 80/80
+[   8288s]    búsqueda completa, pos 21
+[   8926s]    búsqueda completa, pos 22
+[   9762s] C_externo_capa12_clave11 msg 1 True | acumulado: mensajes 2/2, tokens 151/151
+[  10180s]    búsqueda completa, pos 40
+[  10890s]    búsqueda completa, pos 50
+[  11625s]    búsqueda completa, pos 58
+[  12692s]    búsqueda completa, pos 74
+[  13422s] C_externo_capa12_clave11 msg 2 True | acumulado: mensajes 3/3, tokens 231/231
+[  13836s]    búsqueda completa, pos 35
+[  14556s]    búsqueda completa, pos 39
+[  15457s]    búsqueda completa, pos 57
+[  16435s]    búsqueda completa, pos 78
+[  17181s] C_externo_capa12_clave11 msg 3 True | acumulado: mensajes 4/4, tokens 311/311
+[  17463s]    búsqueda completa, pos 46
+[  18196s] C_externo_capa12_clave11 msg 4 True | acumulado: mensajes 5/5, tokens 360/360
+[  18356s]    búsqueda completa, pos 6
+[  19045s]    búsqueda completa, pos 10
+[  19697s]    búsqueda completa, pos 13
+[  20507s]    búsqueda completa, pos 25
+[  21161s]    búsqueda completa, pos 28
+[  21904s]    búsqueda completa, pos 31
+[  22799s]    búsqueda completa, pos 46
+[  23659s]    búsqueda completa, pos 55
+[  24440s]    búsqueda completa, pos 58
+[  25377s] C_externo_capa12_clave11 msg 5 True | acumulado: mensajes 6/6, tokens 440/440
+[  25706s]    búsqueda completa, pos 32
+[  26379s]    búsqueda completa, pos 36
+[  27068s] C_externo_capa12_clave11 msg 6 True | acumulado: mensajes 7/7, tokens 479/479
+[  27133s]    búsqueda completa, pos 0
+[  28018s]    búsqueda completa, pos 32
+[  28739s]    búsqueda completa, pos 43
+[  29364s] C_externo_capa12_clave11 msg 7 True | acumulado: mensajes 8/8, tokens 529/529
+[  29457s]    búsqueda completa, pos 8
+[  30375s]    búsqueda completa, pos 31
+[  31282s]    búsqueda completa, pos 54
+[  32025s] C_externo_capa12_clave11 msg 8 True | acumulado: mensajes 9/9, tokens 586/586
+[  32097s]    búsqueda completa, pos 1
+[  32643s]    búsqueda completa, pos 8
+[  33428s]    búsqueda completa, pos 47
+[  34391s]    búsqueda completa, pos 64
+[  35184s]    búsqueda completa, pos 68
+[  36354s] C_externo_capa12_clave11 msg 9 True | acumulado: mensajes 10/10, tokens 666/666
+[  36841s]    búsqueda completa, pos 38
+[  37529s] C_externo_capa12_clave11 msg 10 True | acumulado: mensajes 11/11, tokens 707/707
+[  37716s]    búsqueda completa, pos 22
+[  38606s]    búsqueda completa, pos 48
+[  39302s] C_externo_capa12_clave11 msg 11 True | acumulado: mensajes 12/12, tokens 758/758
+[  39511s]    búsqueda completa, pos 27
+[  40164s]    búsqueda completa, pos 31
+[  40821s] C_externo_capa12_clave11 msg 12 True | acumulado: mensajes 13/13, tokens 792/792
+[  41050s]    búsqueda completa, pos 33
+[  41712s]    búsqueda completa, pos 36
+[  42421s]    búsqueda completa, pos 52
+[  43142s] C_externo_capa12_clave11 msg 13 True | acumulado: mensajes 14/14, tokens 847/847
+[  43220s]    búsqueda completa, pos 1
+[  43748s]    búsqueda completa, pos 4
+[  44312s]    búsqueda completa, pos 5
+[  44884s]    búsqueda completa, pos 6
+[  45530s]    búsqueda completa, pos 30
+[  46279s]    búsqueda completa, pos 34
+[  47312s]    búsqueda completa, pos 60
+[  48190s]    búsqueda completa, pos 67
+[  48992s] C_externo_capa12_clave11 msg 14 True | acumulado: mensajes 15/15, tokens 921/921
+[  49062s]    búsqueda completa, pos 1
+[  49586s]    búsqueda completa, pos 3
+[  50833s]    búsqueda completa, pos 57
+[  51720s]    búsqueda completa, pos 74
+[  52438s] C_externo_capa12_clave11 msg 15 True | acumulado: mensajes 16/16, tokens 1001/1001
+[  52808s]    búsqueda completa, pos 23
+[  53543s]    búsqueda completa, pos 32
+[  54301s]    búsqueda completa, pos 42
+[  54973s] C_externo_capa12_clave11 msg 16 True | acumulado: mensajes 17/17, tokens 1046/1046
+[  55541s]    búsqueda completa, pos 47
+[  56352s]    búsqueda completa, pos 60
+[  57093s] C_externo_capa12_clave11 msg 17 True | acumulado: mensajes 18/18, tokens 1109/1109
+[  57472s]    búsqueda completa, pos 36
+[  58119s]    búsqueda completa, pos 37
+[  58799s]    búsqueda completa, pos 50
+[  59746s]    búsqueda completa, pos 73
+[  60440s] C_externo_capa12_clave11 msg 18 True | acumulado: mensajes 19/19, tokens 1189/1189
+[  60502s]    búsqueda completa, pos 0
+[  61143s]    búsqueda completa, pos 10
+[  61763s]    búsqueda completa, pos 13
+[  62415s]    búsqueda completa, pos 19
+[  63235s]    búsqueda completa, pos 41
+[  63998s]    búsqueda completa, pos 46
+[  64677s]    búsqueda completa, pos 49
+[  65386s]    búsqueda completa, pos 52
+[  66081s]    búsqueda completa, pos 54
+[  66808s]    búsqueda completa, pos 61
+[  67597s]    búsqueda completa, pos 70
+[  68394s] C_externo_capa12_clave11 msg 19 True | acumulado: mensajes 20/20, tokens 1262/1262
+[  68527s]    búsqueda completa, pos 2
+[  69049s]    búsqueda completa, pos 4
+[  69628s]    búsqueda completa, pos 14
+[  70279s]    búsqueda completa, pos 15
+[  70920s]    búsqueda completa, pos 16
+[  71524s]    búsqueda completa, pos 20
+[  72255s]    búsqueda completa, pos 31
+[  72994s]    búsqueda completa, pos 35
+[  73660s]    búsqueda completa, pos 42
+[  74562s]    búsqueda completa, pos 59
+[  75323s]    búsqueda completa, pos 61
+[  76099s]    búsqueda completa, pos 66
+[  76889s]    búsqueda completa, pos 69
+[  77676s] C_externo_capa12_clave11 msg 20 True | acumulado: mensajes 21/21, tokens 1335/1335
+[  77925s]    búsqueda completa, pos 13
+[  78654s]    búsqueda completa, pos 16
+[  79453s]    búsqueda completa, pos 53
+[  80180s] C_externo_capa12_clave11 msg 21 True | acumulado: mensajes 22/22, tokens 1391/1391
+[  80249s]    búsqueda completa, pos 0
+[  81249s]    búsqueda completa, pos 34
+[  82029s]    búsqueda completa, pos 40
+[  82860s]    búsqueda completa, pos 44
+[  83663s] C_externo_capa12_clave11 msg 22 True | acumulado: mensajes 23/23, tokens 1438/1438
+[  83746s]    búsqueda completa, pos 1
+[  84648s] C_externo_capa12_clave11 msg 23 True | acumulado: mensajes 24/24, tokens 1518/1518
+[  84729s]    búsqueda completa, pos 1
+[  85387s]    búsqueda completa, pos 17
+[  86393s]    búsqueda completa, pos 55
+[  87350s]    búsqueda completa, pos 66
+[  88254s]    búsqueda completa, pos 72
+[  89272s]    búsqueda completa, pos 76
+[  90081s] C_externo_capa12_clave11 msg 24 True | acumulado: mensajes 25/25, tokens 1598/1598
+[  90174s]    búsqueda completa, pos 6
+[  90998s]    búsqueda completa, pos 40
+[  91764s] C_externo_capa12_clave11 msg 25 True | acumulado: mensajes 26/26, tokens 1641/1641
+[  92108s]    búsqueda completa, pos 28
+[  92934s]    búsqueda completa, pos 31
+[  93585s] C_externo_capa12_clave11 msg 26 True | acumulado: mensajes 27/27, tokens 1681/1681
+[  94045s]    búsqueda completa, pos 46
+[  94846s]    búsqueda completa, pos 63
+[  95857s] C_externo_capa12_clave11 msg 27 True | acumulado: mensajes 28/28, tokens 1761/1761
+[  95954s]    búsqueda completa, pos 2
+[  96811s]    búsqueda completa, pos 35
+[  97523s] C_externo_capa12_clave11 msg 28 True | acumulado: mensajes 29/29, tokens 1799/1799
+[  97860s]    búsqueda completa, pos 21
+[  98649s]    búsqueda completa, pos 57
+[  99413s]    búsqueda completa, pos 71
+[ 100237s] C_externo_capa12_clave11 msg 29 True | acumulado: mensajes 30/30, tokens 1879/1879
+[ 100684s]    búsqueda completa, pos 28
+[ 101458s]    búsqueda completa, pos 46
+[ 102325s] C_externo_capa12_clave11 msg 30 True | acumulado: mensajes 31/31, tokens 1959/1959
+[ 102403s]    búsqueda completa, pos 1
+[ 103145s]    búsqueda completa, pos 15
+[ 103818s]    búsqueda completa, pos 27
+[ 104470s]    búsqueda completa, pos 31
+[ 105334s]    búsqueda completa, pos 43
+[ 106025s] C_externo_capa12_clave11 msg 31 True | acumulado: mensajes 32/32, tokens 2005/2005
+[ 106311s]    búsqueda completa, pos 31
+[ 106976s]    búsqueda completa, pos 35
+[ 107641s] C_externo_capa12_clave11 msg 32 True | acumulado: mensajes 33/33, tokens 2043/2043
+[ 107827s]    búsqueda completa, pos 8
+[ 108554s] C_externo_capa12_clave11 msg 33 True | acumulado: mensajes 34/34, tokens 2106/2106
+[ 108622s]    búsqueda completa, pos 1
+[ 109963s] C_externo_capa12_clave11 msg 34 True | acumulado: mensajes 35/35, tokens 2186/2186
+[ 110050s]    búsqueda completa, pos 7
+[ 111032s]    búsqueda completa, pos 41
+[ 111702s] C_externo_capa12_clave11 msg 35 True | acumulado: mensajes 36/36, tokens 2230/2230
+[ 111890s]    búsqueda completa, pos 19
+[ 112707s]    búsqueda completa, pos 38
+[ 113375s]    búsqueda completa, pos 42
+[ 114052s] C_externo_capa12_clave11 msg 36 True | acumulado: mensajes 37/37, tokens 2275/2275
+[ 114591s]    búsqueda completa, pos 32
+[ 115243s]    búsqueda completa, pos 36
+[ 115900s] C_externo_capa12_clave11 msg 37 True | acumulado: mensajes 38/38, tokens 2314/2314
+[ 116101s]    búsqueda completa, pos 28
+[ 116762s]    búsqueda completa, pos 39
+[ 117596s]    búsqueda completa, pos 67
+[ 118606s]    búsqueda completa, pos 78
+[ 119317s] C_externo_capa12_clave11 msg 38 True | acumulado: mensajes 39/39, tokens 2394/2394
+[ 119380s]    búsqueda completa, pos 0
+[ 119995s]    búsqueda completa, pos 26
+[ 120625s]    búsqueda completa, pos 28
+[ 121258s] C_externo_capa12_clave11 msg 39 True | acumulado: mensajes 40/40, tokens 2425/2425
+[ 121692s]    búsqueda completa, pos 31
+[ 122349s]    búsqueda completa, pos 35
+[ 123007s] C_externo_capa12_clave11 msg 40 True | acumulado: mensajes 41/41, tokens 2463/2463
+[ 123079s]    búsqueda completa, pos 3
+[ 123789s]    búsqueda completa, pos 10
+[ 124553s]    búsqueda completa, pos 31
+[ 125209s]    búsqueda completa, pos 33
+[ 125862s] C_externo_capa12_clave11 msg 41 True | acumulado: mensajes 42/42, tokens 2499/2499
+[ 126076s]    búsqueda completa, pos 25
+[ 126940s]    búsqueda completa, pos 78
+[ 127638s] C_externo_capa12_clave11 msg 42 True | acumulado: mensajes 43/43, tokens 2579/2579
+[ 127812s]    búsqueda completa, pos 13
+[ 128568s]    búsqueda completa, pos 26
+[ 129200s] C_externo_capa12_clave11 msg 43 True | acumulado: mensajes 44/44, tokens 2608/2608
+[ 129296s]    búsqueda completa, pos 7
+[ 129899s]    búsqueda completa, pos 13
+[ 130640s]    búsqueda completa, pos 20
+[ 131256s]    búsqueda completa, pos 21
+[ 132057s]    búsqueda completa, pos 54
+[ 132683s] C_externo_capa12_clave11 msg 44 True | acumulado: mensajes 45/45, tokens 2669/2669
+[ 133006s]    búsqueda completa, pos 37
+[ 133684s]    búsqueda completa, pos 41
+[ 134357s] C_externo_capa12_clave11 msg 45 True | acumulado: mensajes 46/46, tokens 2713/2713
+[ 135364s]    búsqueda completa, pos 60
+[ 136225s]    búsqueda completa, pos 67
+[ 137021s]    búsqueda completa, pos 72
+[ 137713s] C_externo_capa12_clave11 msg 46 True | acumulado: mensajes 47/47, tokens 2793/2793
+[ 137774s]    búsqueda completa, pos 0
+[ 138551s]    búsqueda completa, pos 34
+[ 139216s]    búsqueda completa, pos 43
+[ 140020s]    búsqueda completa, pos 55
+[ 140729s] C_externo_capa12_clave11 msg 47 True | acumulado: mensajes 48/48, tokens 2851/2851
+[ 141171s]    búsqueda completa, pos 33
+[ 141841s]    búsqueda completa, pos 49
+[ 142689s]    búsqueda completa, pos 75
+[ 143607s]    búsqueda completa, pos 79
+[ 144292s] C_externo_capa12_clave11 msg 48 True | acumulado: mensajes 49/49, tokens 2931/2931
+[ 144696s]    búsqueda completa, pos 15
+[ 145997s]    búsqueda completa, pos 78
+[ 146688s] C_externo_capa12_clave11 msg 49 True | acumulado: mensajes 50/50, tokens 3011/3011
+[ 146820s]    búsqueda completa, pos 2
+[ 147476s]    búsqueda completa, pos 28
+[ 148109s] C_externo_capa12_clave11 msg 50 True | acumulado: mensajes 51/51, tokens 3042/3042
+[ 148317s]    búsqueda completa, pos 20
+[ 148919s]    búsqueda completa, pos 21
+[ 149856s]    búsqueda completa, pos 45
+[ 150454s] C_externo_capa12_clave11 msg 51 True | acumulado: mensajes 52/52, tokens 3094/3094
+[ 150652s]    búsqueda completa, pos 24
+[ 151472s]    búsqueda completa, pos 43
+[ 152291s]    búsqueda completa, pos 64
+[ 152949s] C_externo_capa12_clave11 msg 52 True | acumulado: mensajes 53/53, tokens 3165/3165
+[ 153297s]    búsqueda completa, pos 17
+[ 154028s]    búsqueda completa, pos 34
+[ 154663s] C_externo_capa12_clave11 msg 53 True | acumulado: mensajes 54/54, tokens 3202/3202
+[ 154904s]    búsqueda completa, pos 39
+[ 155557s] C_externo_capa12_clave11 msg 54 True | acumulado: mensajes 55/55, tokens 3244/3244
+[ 155791s]    búsqueda completa, pos 32
+[ 156423s] C_externo_capa12_clave11 msg 55 True | acumulado: mensajes 56/56, tokens 3279/3279
+[ 156499s]    búsqueda completa, pos 2
+[ 157101s]    búsqueda completa, pos 8
+[ 157773s]    búsqueda completa, pos 18
+[ 159057s] C_externo_capa12_clave11 msg 56 True | acumulado: mensajes 57/57, tokens 3359/3359
+[ 159371s]    búsqueda completa, pos 39
+[ 160036s] C_externo_capa12_clave11 msg 57 True | acumulado: mensajes 58/58, tokens 3401/3401
+[ 160547s]    búsqueda completa, pos 32
+[ 161179s]    búsqueda completa, pos 33
+[ 161857s]    búsqueda completa, pos 46
+[ 162538s] C_externo_capa12_clave11 msg 58 True | acumulado: mensajes 59/59, tokens 3450/3450
+[ 162607s]    búsqueda completa, pos 1
+[ 163144s]    búsqueda completa, pos 14
+[ 163791s]    búsqueda completa, pos 20
+[ 164399s]    búsqueda completa, pos 21
+[ 165164s] C_externo_capa12_clave11 msg 59 True | acumulado: mensajes 60/60, tokens 3530/3530
+[ 165373s]    búsqueda completa, pos 16
+[ 166057s]    búsqueda completa, pos 22
+[ 166691s]    búsqueda completa, pos 30
+[ 167352s]    búsqueda completa, pos 39
+[ 168012s]    búsqueda completa, pos 41
+[ 168675s] C_externo_capa12_clave11 msg 60 True | acumulado: mensajes 61/61, tokens 3574/3574
+[ 168971s]    búsqueda completa, pos 23
+[ 169594s] C_externo_capa12_clave11 msg 61 True | acumulado: mensajes 62/62, tokens 3600/3600
+[ 169778s]    búsqueda completa, pos 18
+[ 170571s]    búsqueda completa, pos 31
+[ 171261s]    búsqueda completa, pos 55
+[ 171996s]    búsqueda completa, pos 62
+[ 172795s] C_externo_capa12_clave11 msg 62 True | acumulado: mensajes 63/63, tokens 3680/3680
+[ 173014s]    búsqueda completa, pos 29
+[ 173755s]    búsqueda completa, pos 39
+[ 174415s] C_externo_capa12_clave11 msg 63 True | acumulado: mensajes 64/64, tokens 3722/3722
+[ 174501s]    búsqueda completa, pos 5
+[ 175288s]    búsqueda completa, pos 39
+[ 175945s] C_externo_capa12_clave11 msg 64 True | acumulado: mensajes 65/65, tokens 3764/3764
+[ 176017s]    búsqueda completa, pos 3
+[ 176816s]    búsqueda completa, pos 56
+[ 177625s]    búsqueda completa, pos 60
+[ 178368s] C_externo_capa12_clave11 msg 65 True | acumulado: mensajes 66/66, tokens 3827/3827
+[ 178563s]    búsqueda completa, pos 18
+[ 179159s]    búsqueda completa, pos 19
+[ 179803s]    búsqueda completa, pos 31
+[ 180632s]    búsqueda completa, pos 70
+[ 181319s] C_externo_capa12_clave11 msg 66 True | acumulado: mensajes 67/67, tokens 3904/3904
+[ 181517s]    búsqueda completa, pos 19
+[ 182127s]    búsqueda completa, pos 22
+[ 182758s]    búsqueda completa, pos 32
+[ 183520s]    búsqueda completa, pos 50
+[ 184215s] C_externo_capa12_clave11 msg 67 True | acumulado: mensajes 68/68, tokens 3957/3957
+[ 184285s]    búsqueda completa, pos 2
+[ 185357s]    búsqueda completa, pos 51
+[ 186053s]    búsqueda completa, pos 53
+[ 186871s]    búsqueda completa, pos 62
+[ 187641s]    búsqueda completa, pos 72
+[ 188321s] C_externo_capa12_clave11 msg 68 True | acumulado: mensajes 69/69, tokens 4037/4037
+[ 188541s]    búsqueda completa, pos 34
+[ 189189s]    búsqueda completa, pos 38
+[ 189845s] C_externo_capa12_clave11 msg 69 True | acumulado: mensajes 70/70, tokens 4078/4078
+[ 189913s]    búsqueda completa, pos 1
+[ 190532s]    búsqueda completa, pos 12
+[ 191158s]    búsqueda completa, pos 17
+[ 191764s]    búsqueda completa, pos 18
+[ 192609s]    búsqueda completa, pos 46
+[ 193216s] C_externo_capa12_clave11 msg 70 True | acumulado: mensajes 71/71, tokens 4131/4131
+[ 193457s]    búsqueda completa, pos 16
+[ 194059s]    búsqueda completa, pos 17
+[ 194876s]    búsqueda completa, pos 37
+[ 195457s] C_externo_capa12_clave11 msg 71 True | acumulado: mensajes 72/72, tokens 4171/4171
+[ 195758s]    búsqueda completa, pos 40
+[ 196985s]    búsqueda completa, pos 74
+[ 197678s] C_externo_capa12_clave11 msg 72 True | acumulado: mensajes 73/73, tokens 4251/4251
+[ 197888s]    búsqueda completa, pos 21
+[ 198503s]    búsqueda completa, pos 22
+[ 199501s]    búsqueda completa, pos 68
+[ 200292s]    búsqueda completa, pos 76
+[ 201091s]    búsqueda completa, pos 79
+[ 201803s] C_externo_capa12_clave11 msg 73 True | acumulado: mensajes 74/74, tokens 4331/4331
+[ 202260s]    búsqueda completa, pos 36
+[ 202940s]    búsqueda completa, pos 49
+[ 203628s] C_externo_capa12_clave11 msg 74 True | acumulado: mensajes 75/75, tokens 4383/4383
+[ 203951s]    búsqueda completa, pos 41
+[ 204667s]    búsqueda completa, pos 64
+[ 205664s] C_externo_capa12_clave11 msg 75 True | acumulado: mensajes 76/76, tokens 4463/4463
+[ 206209s]    búsqueda completa, pos 41
+[ 206880s]    búsqueda completa, pos 45
+[ 207562s] C_externo_capa12_clave11 msg 76 True | acumulado: mensajes 77/77, tokens 4511/4511
+[ 207667s]    búsqueda completa, pos 10
+[ 208548s]    búsqueda completa, pos 49
+[ 209251s] C_externo_capa12_clave11 msg 77 True | acumulado: mensajes 78/78, tokens 4563/4563
+[ 209417s]    búsqueda completa, pos 7
+[ 210011s]    búsqueda completa, pos 10
+[ 210632s]    búsqueda completa, pos 14
+[ 211420s]    búsqueda completa, pos 35
+[ 212077s]    búsqueda completa, pos 37
+[ 212755s] C_externo_capa12_clave11 msg 78 True | acumulado: mensajes 79/79, tokens 4603/4603
+[ 212996s]    búsqueda completa, pos 37
+[ 213718s]    búsqueda completa, pos 62
+[ 214475s]    búsqueda completa, pos 64
+[ 215242s]    búsqueda completa, pos 70
+[ 216022s]    búsqueda completa, pos 74
+[ 216812s] C_externo_capa12_clave11 msg 79 True | acumulado: mensajes 80/80, tokens 4680/4680
+[ 217114s]    búsqueda completa, pos 27
+[ 217860s]    búsqueda completa, pos 40
+[ 218526s]    búsqueda completa, pos 44
+[ 219202s] C_externo_capa12_clave11 msg 80 True | acumulado: mensajes 81/81, tokens 4727/4727
+[ 219270s]    búsqueda completa, pos 1
+[ 220011s]    búsqueda completa, pos 22
+[ 220721s]    búsqueda completa, pos 28
+[ 221590s]    búsqueda completa, pos 52
+[ 222425s]    búsqueda completa, pos 70
+[ 223120s] C_externo_capa12_clave11 msg 81 True | acumulado: mensajes 82/82, tokens 4807/4807
+[ 223189s]    búsqueda completa, pos 1
+[ 223720s]    búsqueda completa, pos 5
+[ 224292s]    búsqueda completa, pos 10
+[ 224906s]    búsqueda completa, pos 12
+[ 225679s]    búsqueda completa, pos 37
+[ 226337s]    búsqueda completa, pos 39
+[ 227319s]    búsqueda completa, pos 68
+[ 228108s]    búsqueda completa, pos 74
+[ 228893s] C_externo_capa12_clave11 msg 82 True | acumulado: mensajes 83/83, tokens 4884/4884
+[ 229444s]    búsqueda completa, pos 62
+[ 230200s] C_externo_capa12_clave11 msg 83 True | acumulado: mensajes 84/84, tokens 4949/4949
+[ 230479s]    búsqueda completa, pos 18
+[ 231097s]    búsqueda completa, pos 24
+[ 231825s]    búsqueda completa, pos 29
+[ 232466s] C_externo_capa12_clave11 msg 84 True | acumulado: mensajes 85/85, tokens 4981/4981
+[ 232874s]    búsqueda completa, pos 43
+[ 233555s] C_externo_capa12_clave11 msg 85 True | acumulado: mensajes 86/86, tokens 5027/5027
+[ 233695s]    búsqueda completa, pos 3
+[ 234284s]    búsqueda completa, pos 33
+[ 234942s]    búsqueda completa, pos 37
+[ 235610s] C_externo_capa12_clave11 msg 86 True | acumulado: mensajes 87/87, tokens 5067/5067
+[ 236013s]    búsqueda completa, pos 35
+[ 236765s]    búsqueda completa, pos 39
+[ 237431s] C_externo_capa12_clave11 msg 87 True | acumulado: mensajes 88/88, tokens 5109/5109
+[ 237837s]    búsqueda completa, pos 37
+[ 238496s] C_externo_capa12_clave11 msg 88 True | acumulado: mensajes 89/89, tokens 5149/5149
+[ 239037s]    búsqueda completa, pos 40
+[ 239916s]    búsqueda completa, pos 55
+[ 240651s] C_externo_capa12_clave11 msg 89 True | acumulado: mensajes 90/90, tokens 5207/5207
+[ 241014s]    búsqueda completa, pos 24
+[ 241653s] C_externo_capa12_clave11 msg 90 True | acumulado: mensajes 91/91, tokens 5234/5234
+[ 241911s]    búsqueda completa, pos 21
+[ 242541s]    búsqueda completa, pos 22
+[ 243400s]    búsqueda completa, pos 46
+[ 244009s] C_externo_capa12_clave11 msg 91 True | acumulado: mensajes 92/92, tokens 5287/5287
+[ 244098s]    búsqueda completa, pos 7
+[ 244972s]    búsqueda completa, pos 46
+[ 245689s]    búsqueda completa, pos 50
+[ 246413s] C_externo_capa12_clave11 msg 92 True | acumulado: mensajes 93/93, tokens 5340/5340
+[ 246551s]    búsqueda completa, pos 1
+[ 247092s]    búsqueda completa, pos 6
+[ 247669s]    búsqueda completa, pos 9
+[ 248297s]    búsqueda completa, pos 11
+[ 249049s]    búsqueda completa, pos 26
+[ 249680s] C_externo_capa12_clave11 msg 93 True | acumulado: mensajes 94/94, tokens 5369/5369
+[ 250185s]    búsqueda completa, pos 49
+[ 250891s]    búsqueda completa, pos 53
+[ 251610s] C_externo_capa12_clave11 msg 94 True | acumulado: mensajes 95/95, tokens 5425/5425
+[ 251978s]    búsqueda completa, pos 16
+[ 252599s]    búsqueda completa, pos 24
+[ 253238s] C_externo_capa12_clave11 msg 95 True | acumulado: mensajes 96/96, tokens 5452/5452
+[ 253310s]    búsqueda completa, pos 1
+[ 253938s]    búsqueda completa, pos 7
+[ 254737s]    búsqueda completa, pos 21
+[ 255369s]    búsqueda completa, pos 22
+[ 256006s]    búsqueda completa, pos 24
+[ 256769s]    búsqueda completa, pos 39
+[ 257466s]    búsqueda completa, pos 46
+[ 258411s]    búsqueda completa, pos 64
+[ 259328s] C_externo_capa12_clave11 msg 96 True | acumulado: mensajes 97/97, tokens 5523/5523
+[ 259393s]    búsqueda completa, pos 0
+[ 259897s]    búsqueda completa, pos 6
+[ 260698s]    búsqueda completa, pos 17
+[ 261454s]    búsqueda completa, pos 36
+[ 262166s]    búsqueda completa, pos 45
+[ 262788s] C_externo_capa12_clave11 msg 97 True | acumulado: mensajes 98/98, tokens 5575/5575
+[ 262950s]    búsqueda completa, pos 8
+[ 263565s]    búsqueda completa, pos 16
+[ 264555s]    búsqueda completa, pos 38
+[ 265230s]    búsqueda completa, pos 42
+[ 265918s] C_externo_capa12_clave11 msg 98 True | acumulado: mensajes 99/99, tokens 5620/5620
+[ 266503s]    búsqueda completa, pos 39
+[ 267185s] C_externo_capa12_clave11 msg 99 True | acumulado: mensajes 100/100, tokens 5662/5662
+[ 267185s] FIN C_externo_capa12_clave11 {'mensajes': 100, 'mensajes_exactos': 100, 'tokens': 5662, 'tokens_ok': 5662}
+[ 267208s] FIN E_control_sin_clave {'mensajes': 30, 'mensajes_exactos': 0, 'tokens': 1167, 'tokens_ok': 2}
+[ 267208s] FIN etapa 11

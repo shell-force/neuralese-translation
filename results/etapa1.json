@@ -1,0 +1,44 @@
+{
+ "etapa": 1,
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "n_train": 120,
+ "n_test": 40,
+ "resultados": {
+  "4": {
+   "tokens_ok": 0.9019933554817275,
+   "mensajes_100": 0.025,
+   "rotado_tokens_ok": 0.7314507198228128,
+   "rotado_mensajes_100": 0.025
+  },
+  "8": {
+   "tokens_ok": 0.85437430786268,
+   "mensajes_100": 0.0,
+   "rotado_tokens_ok": 0.6926910299003323,
+   "rotado_mensajes_100": 0.0
+  },
+  "12": {
+   "tokens_ok": 0.8172757475083057,
+   "mensajes_100": 0.0,
+   "rotado_tokens_ok": 0.6816168327796235,
+   "rotado_mensajes_100": 0.0
+  },
+  "16": {
+   "tokens_ok": 0.8250276854928018,
+   "mensajes_100": 0.0,
+   "rotado_tokens_ok": 0.6699889258028793,
+   "rotado_mensajes_100": 0.0
+  },
+  "20": {
+   "tokens_ok": 0.7940199335548173,
+   "mensajes_100": 0.0,
+   "rotado_tokens_ok": 0.6445182724252492,
+   "rotado_mensajes_100": 0.0
+  },
+  "24": {
+   "tokens_ok": 0.7320044296788483,
+   "mensajes_100": 0.0,
+   "rotado_tokens_ok": 0.5636766334440753,
+   "rotado_mensajes_100": 0.0
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "etapa": 4,
+ "modelo": "Qwen/Qwen2.5-0.5B-Instruct",
+ "capa": 24,
+ "n_test": 12,
+ "resultados": {
+  "sin_clave": {
+   "tokens_ok": 0.9317697228144989,
+   "mensajes_100": 0.75,
+   "busquedas_ampliadas": 104,
+   "ejemplos": [
+    {
+     "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "traducido": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "igual": true
+    },
+    {
+     "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+     "traducido": "Holauesto. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cu� cómo y� cómo lo instalﯲ sin más detalles. ¿Podrías ayudarme",
+     "igual": false
+    },
+    {
+     "original": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "traducido": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "igual": true
+    }
+   ]
+  },
+  "con_rotacion_secreta": {
+   "tokens_ok": 0.744136460554371,
+   "mensajes_100": 0.0,
+   "busquedas_ampliadas": 449,
+   "ejemplos": [
+    {
+     "original": "Entendido, pero parece que no ha proporcionado el contexto exacto de la pregunta específica. No puedo determinar con certeza qué tipo de respuesta debería dar si no me proporciona más",
+     "traducido": "Entendido, perouesto porque no ha proporcionьте el contexto exactido de la pregunta específica. No puedo� determine con exactительia qué tipo de respuesta debería dar si no me proporcionesa más",
+     "igual": false
+    },
+    {
+     "original": "Hola amigo. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar cuándo o dónde lo enviaremos sin más detalles. ¿Podrías ayudarme",
+     "traducido": "Holahei. Estoy en un proceso por la necesidad de enviar algo, pero no puedo confirmar qu� cómo ni� donde lo continuuesto sin más datos. ¿Podr㉲ ayudarte",
+     "igual": false
+    },
+    {
+     "original": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un experto en el soporte técnico de móviles y estoy aquí para ayudarte con cualquier problema que tengas,",
+     "traducido": "Hola [Nombre del Agente] mi nombre es [Tu nombre], soy un erratic técnico بشأن el soporte técnico paraጄ автомоб🚄 también estoy aquí para ayudarte con cualquier problema que tengías,",
+     "igual": false
+    }
+   ]
+  }
+ }
+}
