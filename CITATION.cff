@@ -6,3 +6,6 @@ authors:
     website: "https://shell-force.com"
 date-released: 2026-12-26
 license: MIT
+doi: 10.5281/zenodo.25662332
+repository-code: "https://github.com/shell-force/neuralese-translation"
+url: "https://shell-force.com/en/neuralese"

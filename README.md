@@ -1,6 +1,6 @@
 # Translating "neuralese" back into text — a small, measured experiment
 
-**By [Shell Force](https://shell-force.com)** · December 2026 · Code and data: MIT
+**By [Shell Force](https://shell-force.com)** · December 2026 · Code and data: MIT · DOI: [10.5281/zenodo.25662332](https://doi.org/10.5281/zenodo.25662332) · [Project page](https://shell-force.com/en/neuralese)
 
 > English first, **español más abajo**.
 
